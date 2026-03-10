@@ -1,0 +1,5 @@
+Usei TypeScript pois tenho mais domínio (poderia ter usado python também, sem muita diferença)
+
+Usei o pacote `axios` para fazer as requisições HTTP, pois permite facilmente criar `workspaces` para cada endpoint, facilitando a organização do código.
+
+Preferi buscar todos os municípios de uma vez e depois filtrar pois o tamanho da requisição não é tão grande, e evita fazer múltiplas requisições ao servidor, que pode bloquear meu acesso caso a quantidade de cidades que eu queira buscar seja muito grande. Além disso, a filtragem com medida de diferença de strings só é possível com os dados em memória.
